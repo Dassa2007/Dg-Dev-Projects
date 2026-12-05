@@ -1,4 +1,4 @@
-(function(){
+c(function(){
   // Loader
   const ld=document.createElement('div');ld.id='dgdev-loader';ld.className='dgdev-loader-overlay';
   ld.innerHTML='<div class="loader"></div><div class="loader-brand">DG-DEV SYSTEM LOADING</div>';
@@ -24,7 +24,7 @@
     <nav class="side-menu" id="sideMenu">
       <div class="menu-heading">DG-DEV NAVIGATION</div>
       <a href="index.html" class="menu-link"><i class="fa-solid fa-house"></i> Home</a>
-      <a href="profile.html" class="menu-link"><i class="fa-solid fa-user"></i> Profile</a>
+      
       
       <div class="menu-label">PREMIUM TOOLS</div>
       <a href="image-cut.html" class="menu-link"><i class="fa-solid fa-object-group"></i> Image Cut</a>
